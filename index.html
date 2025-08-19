@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div>
+            <img src="logo.png" alt="University Marketplace Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('login')">Login</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+                <li><a href="#" onclick="showPage('about')">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="page active">
+            <h1>Welcome to the University Marketplace</h1>
+            <p>Are you a buyer or a seller?</p>
+            <button onclick="selectRole('buyer')">Buyer</button>
+            <button onclick="selectRole('seller')">Seller</button>
+        </section>
+        <section id="login" class="page">
+            <h1>Login</h1>
+            <form id="login-form">
+                <label for="login-email">Email:</label>
+                <input type="email" id="login-email" name="email" required>
+                <label for="login-password">Password:</label>
+                <input type="password" id="login-password" name="password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" onclick="showPage('signup')">Sign up as a seller</a></p>
+        </section>
+        <section id="signup" class="page">
+            <h1>Sign Up as a Seller</h1>
+            <form id="signup-form">
+                <label for="signup-name">Full Name:</label>
+                <input type="text" id="signup-name" name="name" required>
+                <label for="signup-email">Email:</label>
+                <input type="email" id="signup-email" name="email" required>
+                <label for="signup-password">Password:</label>
+                <input type="password" id="signup-password" name="password" required>
+                <label for="university">University:</label>
+                <input type="text" id="university" name="university" required>
+                <button type="submit">Sign Up</button>
+            </form>
+        </section>
+        <section id="contact" class="page">
+            <h1>Contact Us</h1>
+            <form id="contact-form">
+                <label for="contact-name">Name:</label>
+                <input type="text" id="contact-name" name="name" required>
+                <label for="contact-email">Email:</label>
+                <input type="email" id="contact-email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+        <section id="about" class="page">
+            <h1>About Us</h1>
+            <p>University Marketplace is a platform for university students to buy and sell items within their community.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 University Marketplace</p>
+    </footer>
+</body>
+</html>
